@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruv1725/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/dhruv1725/leetcode/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/dhruv1725/leetcode/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [1189-maximum-number-of-balloons](https://github.com/dhruv1725/leetcode/tree/master/1189-maximum-number-of-balloons) |
 ## String
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/dhruv1725/leetcode/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
