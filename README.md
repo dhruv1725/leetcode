@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/dhruv1725/leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/dhruv1725/leetcode/tree/master/0045-jump-game-ii) |
+| [0051-n-queens](https://github.com/dhruv1725/leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/dhruv1725/leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0064-minimum-path-sum) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0112-path-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/dhruv1725/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
