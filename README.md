@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruv1725/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/dhruv1725/leetcode/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/dhruv1725/leetcode/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/dhruv1725/leetcode/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [1189-maximum-number-of-balloons](https://github.com/dhruv1725/leetcode/tree/master/1189-maximum-number-of-balloons) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dhruv1725/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/dhruv1725/leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/dhruv1725/leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/dhruv1725/leetcode/tree/master/0344-reverse-string) |
 | [0443-string-compression](https://github.com/dhruv1725/leetcode/tree/master/0443-string-compression) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/dhruv1725/leetcode/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/dhruv1725/leetcode/tree/master/0045-jump-game-ii) |
+| [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/dhruv1725/leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/dhruv1725/leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0064-minimum-path-sum) |
@@ -83,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
