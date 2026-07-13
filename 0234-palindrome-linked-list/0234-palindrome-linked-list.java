@@ -18,11 +18,12 @@ class Solution {
         }
 
         ListNode prev=null;
-        while(slow !=null){
-            ListNode next=slow.next;
-            slow.next=prev;
-            prev=slow;
-            slow=next;
+        ListNode curr=slow;
+        while(curr !=null){
+            ListNode next=curr.next;
+            curr.next=prev;
+            prev=curr;
+            curr=next;
         }
         ListNode first=head;
         ListNode second=prev;
