@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/dhruv1725/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/dhruv1725/leetcode/tree/master/0622-design-circular-queue) |
+| [0933-number-of-recent-calls](https://github.com/dhruv1725/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -317,8 +318,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/dhruv1725/leetcode/tree/master/0155-min-stack) |
 | [0622-design-circular-queue](https://github.com/dhruv1725/leetcode/tree/master/0622-design-circular-queue) |
+| [0933-number-of-recent-calls](https://github.com/dhruv1725/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/dhruv1725/leetcode/tree/master/0682-baseball-game) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/dhruv1725/leetcode/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
