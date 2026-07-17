@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/dhruv1725/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/dhruv1725/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/dhruv1725/leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [1550-three-consecutive-odds](https://github.com/dhruv1725/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1652-defuse-the-bomb](https://github.com/dhruv1725/leetcode/tree/master/1652-defuse-the-bomb) |
 | [1670-design-front-middle-back-queue](https://github.com/dhruv1725/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/dhruv1725/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
