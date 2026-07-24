@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/dhruv1725/leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/dhruv1725/leetcode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/dhruv1725/leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/dhruv1725/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruv1725/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0162-find-peak-element](https://github.com/dhruv1725/leetcode/tree/master/0162-find-peak-element) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/dhruv1725/leetcode/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/dhruv1725/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/dhruv1725/leetcode/tree/master/0389-find-the-difference) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/dhruv1725/leetcode/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/dhruv1725/leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/dhruv1725/leetcode/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/dhruv1725/leetcode/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/dhruv1725/leetcode/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/dhruv1725/leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
