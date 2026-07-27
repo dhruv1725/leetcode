@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruv1725/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/dhruv1725/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dhruv1725/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3163-string-compression-iii](https://github.com/dhruv1725/leetcode/tree/master/3163-string-compression-iii) |
 | [3813-vowel-consonant-score](https://github.com/dhruv1725/leetcode/tree/master/3813-vowel-consonant-score) |
 ## Counting
 |  |
