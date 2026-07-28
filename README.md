@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/dhruv1725/leetcode/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/dhruv1725/leetcode/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/dhruv1725/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhruv1725/leetcode/tree/master/0389-find-the-difference) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/dhruv1725/leetcode/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/dhruv1725/leetcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/dhruv1725/leetcode/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/dhruv1725/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhruv1725/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0392-is-subsequence) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/dhruv1725/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/dhruv1725/leetcode/tree/master/1189-maximum-number-of-balloons) |
