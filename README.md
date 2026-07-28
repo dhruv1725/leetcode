@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/dhruv1725/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dhruv1725/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3163-string-compression-iii](https://github.com/dhruv1725/leetcode/tree/master/3163-string-compression-iii) |
+| [3407-substring-matching-pattern](https://github.com/dhruv1725/leetcode/tree/master/3407-substring-matching-pattern) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dhruv1725/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3813-vowel-consonant-score](https://github.com/dhruv1725/leetcode/tree/master/3813-vowel-consonant-score) |
 ## Counting
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/dhruv1725/leetcode/tree/master/0459-repeated-substring-pattern) |
+| [3407-substring-matching-pattern](https://github.com/dhruv1725/leetcode/tree/master/3407-substring-matching-pattern) |
 ## Queue
 |  |
 | ------- |
