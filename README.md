@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/dhruv1725/leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/dhruv1725/leetcode/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/dhruv1725/leetcode/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/dhruv1725/leetcode/tree/master/0257-binary-tree-paths) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/dhruv1725/leetcode/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/dhruv1725/leetcode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/dhruv1725/leetcode/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/dhruv1725/leetcode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/dhruv1725/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/dhruv1725/leetcode/tree/master/0523-continuous-subarray-sum) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/dhruv1725/leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/dhruv1725/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/dhruv1725/leetcode/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/dhruv1725/leetcode/tree/master/0222-count-complete-tree-nodes) |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/dhruv1725/leetcode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/dhruv1725/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/dhruv1725/leetcode/tree/master/0844-backspace-string-compare) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/dhruv1725/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
