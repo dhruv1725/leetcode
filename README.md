@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/dhruv1725/leetcode/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/dhruv1725/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/dhruv1725/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/dhruv1725/leetcode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/dhruv1725/leetcode/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/dhruv1725/leetcode/tree/master/0917-reverse-only-letters) |
 | [1189-maximum-number-of-balloons](https://github.com/dhruv1725/leetcode/tree/master/1189-maximum-number-of-balloons) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/dhruv1725/leetcode/tree/master/0459-repeated-substring-pattern) |
+| [0796-rotate-string](https://github.com/dhruv1725/leetcode/tree/master/0796-rotate-string) |
 | [3407-substring-matching-pattern](https://github.com/dhruv1725/leetcode/tree/master/3407-substring-matching-pattern) |
 ## Queue
 |  |
