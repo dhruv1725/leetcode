@@ -1,20 +1,21 @@
 class Solution {
     public int longestPalindrome(String s) {
-       int[] freq = new int[128];
-       for(char ch:s.toCharArray()){
-        freq[ch]++;
-       }int count=0;
-       for(int i=0;i<128;i++){
-        if(freq[i]%2==0){
-            count+=freq[i];
+        int[] freq = new int[128];
+        for (char ch : s.toCharArray()) {
+            freq[ch]++;
         }
-        else{
-            count+=freq[i]-1;
+
+        int count = 0;
+        boolean hasodd=false;
+
+        for (int i = 0; i < 128; i++) {
+            if (freq[i] % 2 == 0) {
+                count += freq[i];
+            }else {
+                count += freq[i] - 1;
+                hasodd=true;
+            }
         }
-       }
-       if(count < s.length()){
-        count++;
-       }
-       return count ; 
+        return hasodd ? count + 1 : count;
     }
 }
