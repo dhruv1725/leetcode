@@ -1,18 +1,22 @@
 class Solution {
+    private Integer[][] dp;
     public boolean stoneGame(int[] piles) {
         int n = piles.length;
-        int[] dp = new int[n];
-
-        for(int i=0 ; i<n ; i++){
-            dp[i] = piles[i];
+        dp = new Integer[n][n];
+        return solve(piles,0,n-1) > 0;
+        
+    }
+    private int solve(int[] piles,int i,int j){
+        if(i==j){
+            return piles[i];
         }
 
-        for(int i = n-2; i>=0 ; i--){
-            for(int j=i+1; j<n; j++){
-                dp[j]=Math.max(piles[i]-dp[j],piles[j]-dp[j-1]);
-             
-            }
+        if(dp[i][j] != null){
+            return dp[i][j];
         }
-        return dp[n-1]>0;
+        int pickleft = piles[i] -solve(piles,i+1,j);
+        int pickright= piles[j] -solve(piles,i,j-1);
+        dp[i][j]=Math.max(pickleft,pickright);
+        return dp[i][j];
     }
 }
