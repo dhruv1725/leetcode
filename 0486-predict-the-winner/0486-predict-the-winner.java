@@ -1,29 +1,21 @@
 class Solution {
+    private Integer[][] dp;
     public boolean predictTheWinner(int[] nums) {
-        int n = nums.length;
-        int[][] dp = new int[n][n];
-
-        // If only one number is available
-        for (int i = 0; i < n; i++) {
-            dp[i][i] = nums[i];
+        int n=nums.length;
+        dp = new Integer[n][n];
+        return solve(nums,0,n-1) >= 0;
+    }
+    private int solve(int[] nums,int i,int j){
+        if(i==j){
+            return nums[i];
+        }
+        if(dp[i][j] != null){
+            return dp[i][j];
         }
 
-        // Length of current subarray
-        for (int len = 2; len <= n; len++) {
-            for (int i = 0; i <= n - len; i++) {
-
-                int j = i + len - 1;
-
-                // Player chooses nums[i]
-                int takeLeft = nums[i] - dp[i + 1][j];
-
-                // Player chooses nums[j]
-                int takeRight = nums[j] - dp[i][j - 1];
-
-                dp[i][j] = Math.max(takeLeft, takeRight);
-            }
-        }
-
-        return dp[0][n - 1] >= 0;
+        int pickleft = nums[i]-solve(nums,i+1,j);
+        int pickright =nums[j]-solve(nums,i,j-1);
+        dp[i][j] =Math.max(pickleft,pickright);
+        return dp[i][j];
     }
 }
