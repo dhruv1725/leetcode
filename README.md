@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/dhruv1725/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/dhruv1725/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhruv1725/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/dhruv1725/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/dhruv1725/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dhruv1725/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/dhruv1725/leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/dhruv1725/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/dhruv1725/leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
 | [0962-maximum-width-ramp](https://github.com/dhruv1725/leetcode/tree/master/0962-maximum-width-ramp) |
 | [1550-three-consecutive-odds](https://github.com/dhruv1725/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1652-defuse-the-bomb](https://github.com/dhruv1725/leetcode/tree/master/1652-defuse-the-bomb) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/dhruv1725/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/dhruv1725/leetcode/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
 ## Greedy
 |  |
 | ------- |
@@ -482,4 +485,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/dhruv1725/leetcode/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
