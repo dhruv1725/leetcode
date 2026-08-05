@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/dhruv1725/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhruv1725/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
+| [0989-add-to-array-form-of-integer](https://github.com/dhruv1725/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/dhruv1725/leetcode/tree/master/1025-divisor-game) |
 | [1406-stone-game-iii](https://github.com/dhruv1725/leetcode/tree/master/1406-stone-game-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/dhruv1725/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/dhruv1725/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
 | [0962-maximum-width-ramp](https://github.com/dhruv1725/leetcode/tree/master/0962-maximum-width-ramp) |
+| [0989-add-to-array-form-of-integer](https://github.com/dhruv1725/leetcode/tree/master/0989-add-to-array-form-of-integer) |
 | [1406-stone-game-iii](https://github.com/dhruv1725/leetcode/tree/master/1406-stone-game-iii) |
 | [1550-three-consecutive-odds](https://github.com/dhruv1725/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1652-defuse-the-bomb](https://github.com/dhruv1725/leetcode/tree/master/1652-defuse-the-bomb) |
