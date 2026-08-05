@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruv1725/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2000-reverse-prefix-of-word](https://github.com/dhruv1725/leetcode/tree/master/2000-reverse-prefix-of-word) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/dhruv1725/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/dhruv1725/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dhruv1725/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dhruv1725/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/dhruv1725/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dhruv1725/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/dhruv1725/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dhruv1725/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dhruv1725/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/dhruv1725/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/dhruv1725/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/dhruv1725/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/dhruv1725/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3731-find-missing-elements](https://github.com/dhruv1725/leetcode/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dhruv1725/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Binary Search
