@@ -4,11 +4,11 @@ class Solution {
         int i = num.length - 1;
         while (i >= 0 || k > 0) {
             if (i >= 0) {
-                k += num[i];
+                k=k + num[i];
                 i--;
             }
             ans.add(k % 10);
-            k /= 10;
+            k= k/ 10;
         }
         Collections.reverse(ans);
         return ans;
