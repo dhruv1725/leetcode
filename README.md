@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/dhruv1725/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dhruv1725/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/dhruv1725/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3731-find-missing-elements](https://github.com/dhruv1725/leetcode/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dhruv1725/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## String
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3407-substring-matching-pattern](https://github.com/dhruv1725/leetcode/tree/master/3407-substring-matching-pattern) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dhruv1725/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dhruv1725/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/dhruv1725/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3813-vowel-consonant-score](https://github.com/dhruv1725/leetcode/tree/master/3813-vowel-consonant-score) |
 ## Counting
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/dhruv1725/leetcode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dhruv1725/leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/dhruv1725/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/dhruv1725/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Math
 |  |
