@@ -1,33 +1,27 @@
 class Solution {
     public boolean lemonadeChange(int[] bills) {
-        HashMap<Integer,Integer> map=new HashMap<>();
-        for(int i=0; i<bills.length; i++){
-           if(bills[i]==5){
-             map.put(5,map.getOrDefault(5,0)+1);
-           }
-           else if(bills[i]==10){
-            map.put(10,map.getOrDefault(10,0)+1);
-              if(map.getOrDefault(5,0)>=1){
-                map.put(5,map.getOrDefault(5,0)-1);
-              }
-              else{
-                return false;
-              }
-           }
-           else{
-            map.put(20,map.getOrDefault(20,0)+1);
-            if(map.getOrDefault(10,0)>=1 && map.getOrDefault(5,0)>=1){
-                map.put(10,map.getOrDefault(10,0)-1);
-                map.put(5,map.getOrDefault(5,0)-1);
-            }
-            else if(map.getOrDefault(5,0)>=3){
-                map.put(5,map.getOrDefault(5,0)-3);
+        int five = 0;
+        int ten = 0;
+        for (int bill : bills) {
+            if (bill == 5) {
+                five++;
+            } else if (bill == 10) {
+                if (five == 0)
+                    return false;
+                five--;
+                ten++;
+            } else {
+                if (ten >= 1 && five >= 1) {
+                    ten--;
+                    five--;
+                } else if (five >= 3) {
+                    five -= 3;
 
-            }else{
-                return false;
+                } else {
+                    return false;
+                }
             }
-           } 
         }
-        return true;    
+        return true;
     }
 }
