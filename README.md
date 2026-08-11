@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhruv1725/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/dhruv1725/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/dhruv1725/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/dhruv1725/leetcode/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/dhruv1725/leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/dhruv1725/leetcode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/dhruv1725/leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/dhruv1725/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/dhruv1725/leetcode/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/dhruv1725/leetcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/dhruv1725/leetcode/tree/master/0509-fibonacci-number) |
 ## Array
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/dhruv1725/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/dhruv1725/leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/dhruv1725/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/dhruv1725/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/dhruv1725/leetcode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/dhruv1725/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/dhruv1725/leetcode/tree/master/0503-next-greater-element-ii) |
