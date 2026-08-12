@@ -1,14 +1,14 @@
 class Solution {
     public int maximumWealth(int[][] accounts) {
 
-        int wealth=0;
-        for(int i=0; i<accounts.length; i++){
-            int sum=0;
-            for(int j=0; j<accounts[0].length; j++){
-               sum += accounts[i][j];
-               wealth=Math.max(sum,wealth);
+        int maxWealth=0;
+        for(int[] customer:accounts){
+            int customerWealth=0;
+            for(int bank:customer){
+               customerWealth += bank;
+               maxWealth=Math.max(customerWealth,maxWealth);
             }
         }
-        return wealth;
+        return maxWealth;
     }
 }
