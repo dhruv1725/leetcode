@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1550-three-consecutive-odds](https://github.com/dhruv1725/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1652-defuse-the-bomb](https://github.com/dhruv1725/leetcode/tree/master/1652-defuse-the-bomb) |
 | [1670-design-front-middle-back-queue](https://github.com/dhruv1725/leetcode/tree/master/1670-design-front-middle-back-queue) |
+| [1672-richest-customer-wealth](https://github.com/dhruv1725/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/dhruv1725/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1920-build-array-from-permutation](https://github.com/dhruv1725/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/dhruv1725/leetcode/tree/master/1929-concatenation-of-array) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/dhruv1725/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0064-minimum-path-sum) |
+| [1672-richest-customer-wealth](https://github.com/dhruv1725/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
 |  |
 | ------- |
