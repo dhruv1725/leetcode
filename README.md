@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/dhruv1725/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/dhruv1725/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0162-find-peak-element](https://github.com/dhruv1725/leetcode/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/dhruv1725/leetcode/tree/master/0179-largest-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv1725/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/dhruv1725/leetcode/tree/master/0216-combination-sum-iii) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/dhruv1725/leetcode/tree/master/0018-4sum) |
 | [0047-permutations-ii](https://github.com/dhruv1725/leetcode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
+| [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/dhruv1725/leetcode/tree/master/0179-largest-number) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/dhruv1725/leetcode/tree/master/0389-find-the-difference) |
@@ -690,9 +692,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
 | [0451-sort-characters-by-frequency](https://github.com/dhruv1725/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## Nim Game
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/dhruv1725/leetcode/tree/master/0292-nim-game) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
