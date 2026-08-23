@@ -5,10 +5,7 @@ class Solution {
         for(int key:candyType){
             map.add(key);
         }
-        int candyeat = n /2;
-        if(map.size() >= candyeat){
-            return candyeat;
-        }
-        return map.size();
+        int candy = n /2;
+        return map.size() >= candy ? candy:map.size();
     }
 }
