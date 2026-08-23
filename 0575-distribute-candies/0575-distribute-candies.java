@@ -6,6 +6,6 @@ class Solution {
         for(int key:candyType){
             map.add(key);
         }
-        return map.size() >= maxCandy ? maxCandy:map.size();
+        return map.size() < maxCandy ? map.size(): maxCandy;
     }
 }
