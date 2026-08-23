@@ -1,9 +1,9 @@
 class Solution {
     public int distributeCandies(int[] candyType) {
         int n = candyType.length;
-        HashMap<Integer,Integer> map = new HashMap<>();
+        HashSet<Integer> map = new HashSet<>();
         for(int key:candyType){
-            map.put(key,map.getOrDefault(key,0)+1);
+            map.add(key);
         }
         int candyeat = n /2;
         if(map.size() >= candyeat){
