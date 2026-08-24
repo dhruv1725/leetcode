@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhruv1725/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/dhruv1725/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/dhruv1725/leetcode/tree/master/0119-pascals-triangle-ii) |
+| [0135-candy](https://github.com/dhruv1725/leetcode/tree/master/0135-candy) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/dhruv1725/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/dhruv1725/leetcode/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
@@ -421,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/dhruv1725/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/dhruv1725/leetcode/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/dhruv1725/leetcode/tree/master/0135-candy) |
 | [0179-largest-number](https://github.com/dhruv1725/leetcode/tree/master/0179-largest-number) |
 | [0402-remove-k-digits](https://github.com/dhruv1725/leetcode/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/dhruv1725/leetcode/tree/master/0409-longest-palindrome) |
