@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/dhruv1725/leetcode/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/dhruv1725/leetcode/tree/master/0164-maximum-gap) |
 | [0179-largest-number](https://github.com/dhruv1725/leetcode/tree/master/0179-largest-number) |
+| [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/dhruv1725/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/dhruv1725/leetcode/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/dhruv1725/leetcode/tree/master/0239-sliding-window-maximum) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/dhruv1725/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0064-minimum-path-sum) |
+| [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dhruv1725/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1672-richest-customer-wealth](https://github.com/dhruv1725/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
@@ -517,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/dhruv1725/leetcode/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/dhruv1725/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/dhruv1725/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/dhruv1725/leetcode/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/dhruv1725/leetcode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/dhruv1725/leetcode/tree/master/0404-sum-of-left-leaves) |
@@ -530,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/dhruv1725/leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/dhruv1725/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/dhruv1725/leetcode/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/dhruv1725/leetcode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/dhruv1725/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [3310-remove-methods-from-project](https://github.com/dhruv1725/leetcode/tree/master/3310-remove-methods-from-project) |
@@ -759,4 +763,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/dhruv1725/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
