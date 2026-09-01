@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/dhruv1725/leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/dhruv1725/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/dhruv1725/leetcode/tree/master/0877-stone-game) |
+| [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/dhruv1725/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0916-word-subsets](https://github.com/dhruv1725/leetcode/tree/master/0916-word-subsets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/dhruv1725/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/dhruv1725/leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhruv1725/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/dhruv1725/leetcode/tree/master/0645-set-mismatch) |
+| [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/dhruv1725/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dhruv1725/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/dhruv1725/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/dhruv1725/leetcode/tree/master/0763-partition-labels) |
 | [0860-lemonade-change](https://github.com/dhruv1725/leetcode/tree/master/0860-lemonade-change) |
+| [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/dhruv1725/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dhruv1725/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/dhruv1725/leetcode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -488,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/dhruv1725/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0763-partition-labels](https://github.com/dhruv1725/leetcode/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/dhruv1725/leetcode/tree/master/0844-backspace-string-compare) |
+| [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
 | [0917-reverse-only-letters](https://github.com/dhruv1725/leetcode/tree/master/0917-reverse-only-letters) |
 | [0962-maximum-width-ramp](https://github.com/dhruv1725/leetcode/tree/master/0962-maximum-width-ramp) |
 | [0977-squares-of-a-sorted-array](https://github.com/dhruv1725/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -771,4 +775,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/dhruv1725/leetcode/tree/master/0200-number-of-islands) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
