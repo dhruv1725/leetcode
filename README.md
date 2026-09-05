@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dhruv1725/leetcode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/dhruv1725/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruv1725/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/dhruv1725/leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/dhruv1725/leetcode/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/dhruv1725/leetcode/tree/master/0290-word-pattern) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/dhruv1725/leetcode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/dhruv1725/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/dhruv1725/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/dhruv1725/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/dhruv1725/leetcode/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/dhruv1725/leetcode/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/dhruv1725/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/dhruv1725/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/dhruv1725/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/dhruv1725/leetcode/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/dhruv1725/leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/dhruv1725/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/dhruv1725/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dhruv1725/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -792,4 +795,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/dhruv1725/leetcode/tree/master/0881-boats-to-save-people) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/dhruv1725/leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
